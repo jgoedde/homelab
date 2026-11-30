@@ -50,7 +50,7 @@
           container: finances
     - Syncthing:
         icon: syncthing.png
-        href: http://hub.fritz.box:8384
+        href: http://127.0.0.1:8384
         siteMonitor: http://syncthing:8384
         description: File sync
         widget:
