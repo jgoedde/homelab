@@ -15,8 +15,3 @@ updates:
     ignore:
       # Karakeep pins Meilisearch; major data-format changes need manual migration
       - dependency-name: "getmeili/meilisearch"
-    groups:
-      immich:
-        patterns:
-          - immich-app/immich-server
-          - immich-app/immich-machine-learning
