@@ -1,6 +1,6 @@
 services:
   finances:
-    image: ghcr.io/jgoedde/finances:2.13.3
+    image: ghcr.io/jgoedde/finances:2.13.4
     restart: unless-stopped
     container_name: finances
     env_file:
